@@ -1,0 +1,22 @@
+# Ambientes Virtuais Python
+venv/
+*.venv
+env/
+.env
+
+# Cache e arquivos compilados do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Arquivos de configuração do VS Code (opcional, se específico da máquina)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
