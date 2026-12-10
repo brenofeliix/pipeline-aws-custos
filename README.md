@@ -1,9 +1,9 @@
-# Desafio P&D Multicloud com IA - Trilha A
+# Desafío I+D Multicloud con IA - Track A
 
-Este projeto foi desenvolvido como parte do desafio da Trilha A - P&D Multicloud com IA, visando a criação de um pipeline inteligente para coleta e análise de custos de ambientes multicloud, com aplicação de modelo preditivo.
+Este proyecto se desarrolló como parte del desafío Track A - I+D Multicloud con IA. Su objetivo es crear un pipeline inteligente para recopilar y analizar los costes de entornos multicloud, aplicando un modelo predictivo.
 
 ## Objetivo
-Construir um pipeline de ingestão, processamento e análise de dados públicos de custo de nuvem, com aplicação de modelo preditivo (Regressão Linear).
+Construir un pipeline de ingesta, procesamiento y análisis de datos públicos de costes de la nube, con un modelo predictivo (regresión lineal).
 
 ## Requisitos
 - Python 3.x
@@ -13,38 +13,38 @@ Construir um pipeline de ingestão, processamento e análise de dados públicos 
 - seaborn
 - jupyter
 
-## Estrutura do Projeto
-- `/data`: datasets (bruto e processado)
-- `/outputs`: arquivos gerados pelo pipeline (gráfico e CSV)
-- `/src`: código do pipeline
+## Estructura del proyecto
+- `/data`: datasets (en bruto y procesados)
+- `/outputs`: archivos generados por el pipeline (gráfico y CSV)
+- `/src`: código del pipeline
 - `/notebooks`: notebook explicativo
 - `README.md`
 
-## Como Executar
+## Cómo ejecutarlo
 
-1. Instale dependências:  
+1. Instala las dependencias:  
    `pip install -r requirements.txt`
 
-2. Execute o pipeline:  
+2. Ejecuta el pipeline:  
    `python src/pipeline.py`
 
-3. Visualize o gráfico gerado:  
+3. Consulta el gráfico generado:  
    `outputs/result_plot.png`
 
 4. Notebook:  
-   Abra com Jupyter:  
+   Ábrelo con Jupyter:  
    `jupyter notebook notebooks/pipeline_aws_pricing.ipynb`
 
-## Entrega
-- Código-fonte comentado
+## Entregables
+- Código fuente comentado
 - Notebook explicativo
-- Gráfico de resultado
-- CSV com dados tratados
+- Gráfico de resultados
+- CSV con los datos tratados
 
-## Modelo Preditivo
-Regressão Linear para prever o custo mensal com base no tipo de instância, região e sistema operacional.
+## Modelo predictivo
+Regresión lineal para predecir el coste mensual en función del tipo de instancia, la región y el sistema operativo.
 
-## Possíveis melhorias
-- Testar modelos mais robustos, como Random Forest.
-- Implementar validação cruzada.
-- Criar painel de visualização dos resultados.
+## Posibles mejoras
+- Probar modelos más robustos, como Random Forest.
+- Implementar validación cruzada.
+- Crear un panel de visualización de los resultados.
